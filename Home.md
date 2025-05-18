@@ -112,4 +112,7 @@ Here you see the Main Menu screen for our little game we are creating I want to 
 
 Here is the link for Figma: https://www.figma.com/design/0hFXm9yTB4ivlUfbM72UnS/201-Assessment-1-Shanon-Williams.?node-id=0-1&t=QC7VsqJH2Lv4Ufnv-1
 
+## 5. Back Story:
+The Character you play as currently nameless at them moment is in a witness protection program currently running his home country: _____ after whistle-blowing a case dismantling a big company from the inside you are now on the run to an unknown hide-out/safe house in an foreign country. In this escape to freedom the character and crew of the ship hiding this Whistle-blower end up in a storm unbelievable swells and currents rock the ship unknowingly they are coming up upon an anomaly flashing in an out this time line an unknowing island with lab grown monsters and dinosaurs ready for war created for war flashes into our timeline some would call it wrong place wrong time runs land upon this island killing most and very badly injuring all crew bar our main character amazingly uninjured it is his job to get help to reach this lab that has lost power released these beasts upon this island, reactivate the power and send out an SOS. in hoping they will send help.   
+
 
